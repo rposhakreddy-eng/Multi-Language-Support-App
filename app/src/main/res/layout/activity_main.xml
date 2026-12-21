@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- APP LOGO -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌍 LingoWorld"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="30dp"/>
+
+        <!-- WELCOME TEXT -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome"
+            android:textSize="14sp"
+            android:textColor="#D9D5FF"
+            android:textStyle="bold"
+            android:layout_marginTop="35dp"/>
+
+        <!-- MAIN HEADING -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/heading"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <!-- DESCRIPTION -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/description"
+            android:textSize="16sp"
+            android:textColor="#E8E8FF"
+            android:gravity="center"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginTop="18dp"/>
+
+        <!-- LANGUAGE CARD -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/card_background"
+            android:layout_marginTop="35dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/language_title"
+                android:textColor="#FFFFFF"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="22dp"/>
+
+            <!-- ENGLISH BUTTON -->
+
+            <TextView
+                android:id="@+id/englishButton"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:background="@drawable/button_primary"
+                android:gravity="center"
+                android:text="@string/english"
+                android:textColor="#30205E"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- TELUGU BUTTON -->
+
+            <TextView
+                android:id="@+id/teluguButton"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:background="@drawable/button_primary"
+                android:gravity="center"
+                android:text="@string/telugu"
+                android:textColor="#30205E"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- HINDI BUTTON -->
+
+            <TextView
+                android:id="@+id/hindiButton"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:background="@drawable/button_primary"
+                android:gravity="center"
+                android:text="@string/hindi"
+                android:textColor="#30205E"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true"/>
+
+        </LinearLayout>
+
+        <!-- FEATURES SECTION -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feature_title"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="32dp"/>
+
+        <!-- FEATURE ONE -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feature_one"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="18dp"/>
+
+        <!-- FEATURE TWO -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feature_two"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="14dp"/>
+
+        <!-- FEATURE THREE -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feature_three"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="14dp"/>
+
+        <!-- START BUTTON -->
+
+        <Button
+            android:id="@+id/startButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/start_button"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#30205E"
+            android:background="@drawable/button_primary"
+            android:elevation="5dp"
+            android:layout_marginTop="35dp"/>
+
+        <!-- FOOTER -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/footer"
+            android:textSize="13sp"
+            android:textColor="#E8E8FF"
+            android:gravity="center"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="25dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

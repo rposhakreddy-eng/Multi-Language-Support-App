@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">లింగోవరల్డ్</string>
+    <string name="welcome">లింగోవరల్డ్‌కు స్వాగతం</string>
+    <string name="heading">భాషల ద్వారా ప్రపంచాన్ని తెలుసుకోండి</string>
+    <string name="description">ఒకే యాప్, ఎన్నో భాషలు. మీ భాషలో ప్రపంచంతో కనెక్ట్ అవ్వండి.</string>
+    <string name="language_title">మీ భాషను ఎంచుకోండి</string>
+    <string name="english">ఇంగ్లీష్</string>
+    <string name="telugu">తెలుగు</string>
+    <string name="hindi">హిందీ</string>
+    <string name="selected_language">మీ పరికర భాష తెలుగు</string>
+    <string name="start_button">ప్రారంభించండి</string>
+    <string name="footer">భాషా అడ్డంకులను తొలగించి అందరినీ కలుపుదాం.</string>
+    <string name="success_message">లింగోవరల్డ్‌కు స్వాగతం!</string>
+    <string name="feature_title">లింగోవరల్డ్ ప్రత్యేకతలు</string>
+    <string name="feature_one">సులభమైన భాషా మద్దతు</string>
+    <string name="feature_two">ఆటోమేటిక్ భాషా వనరులు</string>
+    <string name="feature_three">భాషా అడ్డంకులు లేని ప్రపంచం</string>
+</resources>

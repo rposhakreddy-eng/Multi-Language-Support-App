@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">लिंगोवर्ल्ड</string>
+    <string name="welcome">लिंगोवर्ल्ड में आपका स्वागत है</string>
+    <string name="heading">भाषाओं के माध्यम से दुनिया को जानें</string>
+    <string name="description">एक ऐप, कई भाषाएँ। अपनी भाषा में दुनिया से जुड़ें।</string>
+
+    <string name="language_title">अपनी भाषा चुनें</string>
+
+    <string name="english">अंग्रेज़ी</string>
+    <string name="telugu">तेलुगु</string>
+    <string name="hindi">हिंदी</string>
+
+    <string name="selected_language">आपके डिवाइस की भाषा हिंदी है</string>
+
+    <string name="start_button">शुरू करें</string>
+
+    <string name="footer">भाषा की बाधाओं को दूर करें, लोगों को जोड़ें।</string>
+
+    <string name="success_message">लिंगोवर्ल्ड में आपका स्वागत है!</string>
+
+    <string name="feature_title">लिंगोवर्ल्ड क्यों?</string>
+
+    <string name="feature_one">आसान भाषा समर्थन</string>
+    <string name="feature_two">स्वचालित भाषा संसाधन</string>
+    <string name="feature_three">भाषा की बाधाओं से मुक्त दुनिया</string>
+
+</resources>
