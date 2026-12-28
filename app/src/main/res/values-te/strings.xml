@@ -16,4 +16,8 @@
     <string name="feature_one">సులభమైన భాషా మద్దతు</string>
     <string name="feature_two">ఆటోమేటిక్ భాషా వనరులు</string>
     <string name="feature_three">భాషా అడ్డంకులు లేని ప్రపంచం</string>
+    <string name="tamil">తమిళం</string>
+    <string name="kannada">కన్నడ</string>
+    <string name="malayalam">మలయాళం</string>
+    <string name="marathi">మరాఠీ</string>
 </resources>

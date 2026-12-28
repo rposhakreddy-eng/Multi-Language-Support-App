@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ലിംഗോവേൾഡ്</string>
+    <string name="welcome">ലിംഗോവേൾഡിലേക്ക് സ്വാഗതം</string>
+    <string name="heading">ഭാഷകളിലൂടെ ലോകത്തെ അറിയുക</string>
+    <string name="description">ഒരു ആപ്പ്, നിരവധി ഭാഷകൾ. നിങ്ങളുടെ ഭാഷയിൽ ലോകവുമായി ബന്ധപ്പെടുക.</string>
+    <string name="language_title">നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="english">ഇംഗ്ലീഷ്</string>
+    <string name="telugu">തെലുങ്ക്</string>
+    <string name="hindi">ഹിന്ദി</string>
+    <string name="tamil">തമിഴ്</string>
+    <string name="kannada">കന്നഡ</string>
+    <string name="malayalam">മലയാളം</string>
+    <string name="marathi">മറാത്തി</string>
+    <string name="selected_language">നിങ്ങളുടെ ഉപകരണ ഭാഷ മലയാളം</string>
+    <string name="start_button">തുടങ്ങുക</string>
+    <string name="footer">ഭാഷാ തടസ്സങ്ങൾ തകർത്ത്, ആളുകളെ ബന്ധിപ്പിക്കാം.</string>
+    <string name="success_message">ലിംഗോവേൾഡിലേക്ക് സ്വാഗതം!</string>
+    <string name="feature_title">എന്തുകൊണ്ട് ലിംഗോവേൾഡ്?</string>
+    <string name="feature_one">എളുപ്പമുള്ള ഭാഷാ പിന്തുണ</string>
+    <string name="feature_two">ഓട്ടോമാറ്റിക് ഭാഷാ വിഭവങ്ങൾ</string>
+    <string name="feature_three">ഭാഷാ തടസ്സമില്ലാത്ത ലോകം</string>
+</resources>

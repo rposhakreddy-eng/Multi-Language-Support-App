@@ -29,4 +29,8 @@
     <string name="feature_two">Automatic translation resources</string>
     <string name="feature_three">A world without language barriers</string>
 
+    <string name="tamil">Tamil</string>
+    <string name="kannada">Kannada</string>
+    <string name="malayalam">Malayalam</string>
+    <string name="marathi">Marathi</string>
 </resources>

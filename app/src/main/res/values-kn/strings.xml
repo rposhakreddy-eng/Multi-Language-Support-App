@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಲಿಂಗೋವರ್ಲ್ಡ್</string>
+    <string name="welcome">ಲಿಂಗೋವರ್ಲ್ಡ್‌ಗೆ ಸುಸ್ವಾಗತ</string>
+    <string name="heading">ಭಾಷೆಗಳ ಮೂಲಕ ಜಗತ್ತನ್ನು ತಿಳಿಯಿರಿ</string>
+    <string name="description">ಒಂದೇ ಆ್ಯಪ್, ಅನೇಕ ಭಾಷೆಗಳು. ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಜಗತ್ತಿನೊಂದಿಗೆ ಸೇರಿ.</string>
+    <string name="language_title">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="english">ಇಂಗ್ಲಿಷ್</string>
+    <string name="telugu">ತೆಲುಗು</string>
+    <string name="hindi">ಹಿಂದಿ</string>
+    <string name="tamil">ತಮಿಳು</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="malayalam">ಮಲಯಾಳಂ</string>
+    <string name="marathi">ಮರಾಠಿ</string>
+    <string name="selected_language">ನಿಮ್ಮ ಸಾಧನದ ಭಾಷೆ ಕನ್ನಡ</string>
+    <string name="start_button">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="footer">ಭಾಷೆಯ ಅಡೆತಡೆಗಳನ್ನು ಮುರಿದು, ಜನರನ್ನು ಸೇರಿಸೋಣ.</string>
+    <string name="success_message">ಲಿಂಗೋವರ್ಲ್ಡ್‌ಗೆ ಸುಸ್ವಾಗತ!</string>
+    <string name="feature_title">ಏಕೆ ಲಿಂಗೋವರ್ಲ್ಡ್?</string>
+    <string name="feature_one">ಸುಲಭ ಭಾಷಾ ಬೆಂಬಲ</string>
+    <string name="feature_two">ಸ್ವಯಂಚಾಲಿತ ಭಾಷಾ ಸಂಪನ್ಮೂಲಗಳು</string>
+    <string name="feature_three">ಭಾಷೆಯ ಅಡೆತಡೆ ಇಲ್ಲದ ಜಗತ್ತು</string>
+</resources>
